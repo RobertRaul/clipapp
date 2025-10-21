@@ -1,0 +1,9 @@
+{
+  "kick_channels": [
+    "elmacarius",
+    "leostyledota"
+  ],
+  "clip_limit": 5,
+  "download_path": "videos/raw/",
+  "process_path": "videos/processed/"
+}
